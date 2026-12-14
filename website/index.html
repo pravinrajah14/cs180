@@ -429,6 +429,37 @@
     rearing keyframes from Stage 7, and the faster 4-step recipe made it practical to try many seeds per shot.
   </p>
 
+  <h3>The four final shots</h3>
+  <div class="grid-2">
+    <figure class="clip">
+      <video src="media/video/football/uw_hl1_720p.mp4" autoplay muted loop playsinline controls preload="metadata"></video>
+      <p class="clip-missing" hidden>Clip not added yet: <code>media/video/football/uw_hl1_720p.mp4</code></p>
+      <figcaption>Washington: husky &rarr; Ross (animal &rarr; player).</figcaption>
+    </figure>
+    <figure class="clip">
+      <video src="media/video/football/tex_hl1_720p.mp4" autoplay muted loop playsinline controls preload="metadata"></video>
+      <p class="clip-missing" hidden>Clip not added yet: <code>media/video/football/tex_hl1_720p.mp4</code></p>
+      <figcaption>Texas: longhorn &rarr; player (animal &rarr; player).</figcaption>
+    </figure>
+    <figure class="clip">
+      <video src="media/video/football/psu_hl1_720p.mp4" autoplay muted loop playsinline controls preload="metadata"></video>
+      <p class="clip-missing" hidden>Clip not added yet: <code>media/video/football/psu_hl1_720p.mp4</code></p>
+      <figcaption>Penn State: player &rarr; mountain lion.</figcaption>
+    </figure>
+    <figure class="clip">
+      <video src="media/video/football/cal_hl1_720p.mp4" autoplay muted loop playsinline controls preload="metadata"></video>
+      <p class="clip-missing" hidden>Clip not added yet: <code>media/video/football/cal_hl1_720p.mp4</code></p>
+      <figcaption>Cal: player &rarr; golden bear (hero shot).</figcaption>
+    </figure>
+  </div>
+
+  <h3>The reel</h3>
+  <figure class="clip">
+    <video src="media/video/football/football_reel.mp4" muted playsinline controls preload="metadata"></video>
+    <p class="clip-missing" hidden>Reel not added yet: <code>media/video/football/football_reel.mp4</code></p>
+    <figcaption>The highlight reel cut (animatic with the finished shots).</figcaption>
+  </figure>
+
   <figure>
     <img src="media/img/s9_football_finals.jpg" alt="Frame strips of the four football final shots" />
     <figcaption>Frames from the four shots (Texas, Penn State, Washington, Cal), two candidate renders each. Numbers are frame indices.</figcaption>
@@ -545,5 +576,12 @@
   CS180 Final Project &middot; Fall 2026
 </footer>
 
+<script>
+{ // Hide football players whose clip isn't in the folder yet, and show which file is missing.
+  for (const v of document.querySelectorAll('figure.clip video')) {
+    v.addEventListener('error', () => { v.hidden = true; v.parentElement.querySelector('.clip-missing').hidden = false; });
+  }
+}
+</script>
 </body>
 </html>

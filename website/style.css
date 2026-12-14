@@ -143,3 +143,13 @@ footer {
   color: var(--muted);
   font-size: 0.88rem;
 }
+
+.clip-missing {
+  border: 1px dashed var(--border);
+  border-radius: 6px;
+  padding: 2.5rem 1rem;
+  text-align: center;
+  color: var(--muted);
+  background: var(--card-bg);
+  margin: 0;
+}
